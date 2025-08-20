@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.btn {
+  @apply inline-flex items-center justify-center rounded-2xl px-4 py-2 text-sm font-semibold shadow-sm transition hover:opacity-90;
+}
+.btn-primary {
+  @apply bg-blue-600 text-white;
+}
+.badge {
+  @apply px-2 py-1 text-xs rounded-full;
+}
+.badge-created { @apply bg-gray-200 text-gray-800; }
+.badge-sent { @apply bg-blue-200 text-blue-800; }
+.badge-returned { @apply bg-yellow-200 text-yellow-800; }
+.badge-accepted { @apply bg-green-200 text-green-800; }
+.badge-canceled { @apply bg-red-200 text-red-800; }
+.card { @apply bg-white rounded-2xl shadow p-4; }
+.input { @apply rounded-xl border border-gray-300 px-3 py-2 w-full; }
+.select { @apply rounded-xl border border-gray-300 px-3 py-2 w-full bg-white; }
+.modal-backdrop { @apply fixed inset-0 bg-black bg-opacity-30 flex items-center justify-center; }
+.modal { @apply bg-white rounded-2xl shadow-xl p-6 w-full max-w-lg; }
